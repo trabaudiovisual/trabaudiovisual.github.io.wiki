@@ -1,4 +1,4 @@
-background-image:;
+background-image:;  
 color:;
 background-color:;
 padding:;
