@@ -1,9 +1,9 @@
 Foram utilizadas as tags:
-``<html>
-</html>
-<head>
-</head>
-<title>
+``<html>``
+``</html>``
+``<head>``
+``</head>``
+``<title>``
 </title>
 <link rel="">
 <style>
