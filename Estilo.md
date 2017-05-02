@@ -1,1 +1,21 @@
-ki!
+background-image:;
+color:;
+background-color:;
+padding:;
+float: ;
+text-align:;
+padding:;
+height:;
+text-decoration:;
+display:;
+font-size:;
+border:;
+cursor:;
+position:;
+min-width:;
+box-shadow:;
+z-index:;
+margin:;
+opacity:;
+filter:; 
+font-weight:;
